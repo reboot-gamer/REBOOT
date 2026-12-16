@@ -536,3 +536,13 @@ body {
     gap: 16px;
   }
 }
+/* Fondo oscuro y letras legibles en opciones desplegables */
+.input-box select option {
+  background-color: #071318;
+  color: #ffffff;
+}
+
+.reserva-resumen span {
+  color: #ffffff;
+  font-weight: 500;
+}
