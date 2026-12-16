@@ -80,11 +80,22 @@
           <h3><i class="ph-fill ph-calendar-blank cyan-text"></i> Reservá tu computadora</h3>
           <i class="ph ph-caret-right muted"></i>
         </div>
-        <p class="card-sub">Elegí el horario y asegurá tu PC.</p>
+        <p class="card-sub">Elegí el tipo de PC, horario y cantidad de horas.</p>
+
+        <div class="form-row">
+          <div class="input-box full-span">
+            <i class="ph ph-desktop cyan-text"></i>
+            <select id="tipoPc" onchange="actualizarTotalReserva()">
+              <option value="6000" data-nombre="PC Estándar">PC Estándar — $6.000 / h</option>
+              <option value="12000" data-nombre="PC Gamer">PC Gamer — $12.000 / h</option>
+            </select>
+          </div>
+        </div>
+
         <div class="form-row">
           <div class="input-box">
             <i class="ph ph-calendar"></i>
-            <input type="date" id="fechaReserva" value="2026-12-12">
+            <input type="date" id="fechaReserva" value="2026-12-16">
           </div>
           <div class="input-box">
             <i class="ph ph-clock"></i>
@@ -93,9 +104,27 @@
               <option value="16:00">16:00</option>
               <option value="18:00">18:00</option>
               <option value="20:00">20:00</option>
+              <option value="22:00">22:00</option>
+            </select>
+          </div>
+          <div class="input-box">
+            <i class="ph ph-hourglass"></i>
+            <select id="horasReserva" onchange="actualizarTotalReserva()">
+              <option value="1">1 hora</option>
+              <option value="2">2 horas</option>
+              <option value="3">3 horas</option>
+              <option value="4">4 horas</option>
+              <option value="5">5 horas</option>
+              <option value="6">6 horas</option>
             </select>
           </div>
         </div>
+
+        <div class="reserva-resumen">
+          <span>Total estimado:</span>
+          <strong class="cyan-text" id="totalReserva">$6.000</strong>
+        </div>
+
         <button class="btn-primary full-width" onclick="confirmarReserva()">Reservar ahora</button>
       </div>
 
